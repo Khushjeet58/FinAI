@@ -1,0 +1,3 @@
+# Global settings (fill in as modules get built)
+capital: 1000000        # virtual capital in INR for paper trading
+mode: paper             # paper | live  (keep paper for now)
